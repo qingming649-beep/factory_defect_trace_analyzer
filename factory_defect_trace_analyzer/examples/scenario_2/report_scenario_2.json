@@ -1,0 +1,557 @@
+{
+  "overall_summary": "共分析 96 条质检记录，发现缺陷 16 个，整体缺陷率 16.7%。 缺陷率较高的生产线：LINE_2, LINE_1。 返工失败率为 31.2%，需要关注返工流程。 最可疑风险来源：返工失败风险 杂质。",
+  "suspicious_sources_ranked": [
+    {
+      "source_type": "返工失败风险",
+      "source_id": "杂质",
+      "risk_score": 10.0,
+      "weighted_score": 14.0,
+      "defect_rate": 100.0,
+      "severity_score": 4.0,
+      "rework_failure_rate": 100.0,
+      "total_records": 2,
+      "defective_count": 2,
+      "evidence_details": [
+        "缺陷类型 '杂质' 的返工失败率为 100.0%",
+        "警告: 该缺陷类型返工失败率超过50%，需要特别关注",
+        "平均严重程度: 4.0",
+        "分析样本数: 2 条缺陷记录"
+      ]
+    },
+    {
+      "source_type": "返工失败风险",
+      "source_id": "焊接缺陷",
+      "risk_score": 5.0,
+      "weighted_score": 7.0,
+      "defect_rate": 100.0,
+      "severity_score": 2.0,
+      "rework_failure_rate": 100.0,
+      "total_records": 2,
+      "defective_count": 2,
+      "evidence_details": [
+        "缺陷类型 '焊接缺陷' 的返工失败率为 100.0%",
+        "警告: 该缺陷类型返工失败率超过50%，需要特别关注",
+        "平均严重程度: 2.0",
+        "分析样本数: 2 条缺陷记录"
+      ]
+    },
+    {
+      "source_type": "原料批次",
+      "source_id": "RM_BAD",
+      "risk_score": 2.232,
+      "weighted_score": 4.017,
+      "defect_rate": 46.7,
+      "severity_score": 3.29,
+      "rework_failure_rate": 28.6,
+      "total_records": 30,
+      "defective_count": 14,
+      "evidence_details": [
+        "原料批次 RM_BAD 缺陷率高于基线 180.0%",
+        "缺陷严重程度较高 (当前: 3.29 vs 基线: 3.12)",
+        "该原料批次跨 2 条生产线使用: LINE_1, LINE_2",
+        "涉及 4 台不同设备",
+        "主要缺陷类型: 密封不严 (出现 4 次)",
+        "分析样本数: 30 条记录, 缺陷 14 条",
+        "重要: 该原料批次在 2 条不同生产线均出现缺陷，说明问题很可能来自原料而非特定设备或生产线"
+      ]
+    },
+    {
+      "source_type": "返工失败风险",
+      "source_id": "色泽不均",
+      "risk_score": 2.5,
+      "weighted_score": 3.5,
+      "defect_rate": 100.0,
+      "severity_score": 2.0,
+      "rework_failure_rate": 50.0,
+      "total_records": 2,
+      "defective_count": 2,
+      "evidence_details": [
+        "缺陷类型 '色泽不均' 的返工失败率为 50.0%",
+        "警告: 该缺陷类型返工失败率超过50%，需要特别关注",
+        "平均严重程度: 2.0",
+        "分析样本数: 2 条缺陷记录"
+      ]
+    },
+    {
+      "source_type": "设备-操作员组合",
+      "source_id": "M2_02-刘师傅",
+      "risk_score": 1.421,
+      "weighted_score": 2.132,
+      "defect_rate": 28.6,
+      "severity_score": 3.0,
+      "rework_failure_rate": 50.0,
+      "total_records": 7,
+      "defective_count": 2,
+      "evidence_details": [
+        "设备 M2_02 与操作员 刘师傅 组合缺陷率高于基线 71.4%",
+        "返工失败率: 50.0%",
+        "涉及 3 个产品批次",
+        "使用 4 批原料",
+        "主要缺陷类型: 尺寸偏差(1次), 焊接缺陷(1次)",
+        "分析样本数: 7 条记录, 缺陷 2 条",
+        "组合表现略差于单独操作员表现 (组合: 28.6%, 操作员单独: 18.5%)"
+      ]
+    },
+    {
+      "source_type": "设备-操作员组合",
+      "source_id": "M1_01-李师傅",
+      "risk_score": 1.376,
+      "weighted_score": 2.063,
+      "defect_rate": 26.7,
+      "severity_score": 3.0,
+      "rework_failure_rate": 50.0,
+      "total_records": 15,
+      "defective_count": 4,
+      "evidence_details": [
+        "设备 M1_01 与操作员 李师傅 组合缺陷率高于基线 60.0%",
+        "返工失败率: 50.0%",
+        "涉及 3 个产品批次",
+        "使用 4 批原料",
+        "主要缺陷类型: 杂质(1次), 裂纹(1次)",
+        "分析样本数: 15 条记录, 缺陷 4 条",
+        "组合表现略差于单独设备表现 (组合: 26.7%, 设备单独: 21.4%)"
+      ]
+    },
+    {
+      "source_type": "设备-操作员组合",
+      "source_id": "M1_02-李师傅",
+      "risk_score": 1.269,
+      "weighted_score": 1.903,
+      "defect_rate": 22.2,
+      "severity_score": 3.0,
+      "rework_failure_rate": 50.0,
+      "total_records": 9,
+      "defective_count": 2,
+      "evidence_details": [
+        "返工失败率: 50.0%",
+        "涉及 3 个产品批次",
+        "使用 4 批原料",
+        "主要缺陷类型: 色泽不均(1次), 密封不严(1次)",
+        "分析样本数: 9 条记录, 缺陷 2 条",
+        "组合表现略差于单独设备表现 (组合: 22.2%, 设备单独: 8.3%)"
+      ]
+    },
+    {
+      "source_type": "设备-操作员组合",
+      "source_id": "M2_01-张师傅",
+      "risk_score": 1.248,
+      "weighted_score": 1.871,
+      "defect_rate": 16.7,
+      "severity_score": 4.0,
+      "rework_failure_rate": 50.0,
+      "total_records": 12,
+      "defective_count": 2,
+      "evidence_details": [
+        "组合缺陷严重程度较高 (当前: 4.0 vs 基线: 3.12)",
+        "返工失败率: 50.0%",
+        "涉及 3 个产品批次",
+        "使用 4 批原料",
+        "主要缺陷类型: 裂纹(1次), 杂质(1次)",
+        "分析样本数: 12 条记录, 缺陷 2 条"
+      ]
+    },
+    {
+      "source_type": "设备",
+      "source_id": "M2_02",
+      "risk_score": 1.24,
+      "weighted_score": 1.612,
+      "defect_rate": 25.0,
+      "severity_score": 3.33,
+      "rework_failure_rate": 33.3,
+      "total_records": 12,
+      "defective_count": 3,
+      "evidence_details": [
+        "返工失败率较高 (33.3% vs 基线 31.2%)",
+        "主要缺陷类型: 密封不严(1次), 尺寸偏差(1次), 焊接缺陷(1次)",
+        "分析样本数: 12 条记录, 其中缺陷 3 条"
+      ]
+    },
+    {
+      "source_type": "原料批次",
+      "source_id": "RM_001",
+      "risk_score": 0.784,
+      "weighted_score": 1.41,
+      "defect_rate": 6.7,
+      "severity_score": 2.0,
+      "rework_failure_rate": 50.0,
+      "total_records": 30,
+      "defective_count": 2,
+      "evidence_details": [
+        "该原料批次跨 2 条生产线使用: LINE_1, LINE_2",
+        "涉及 4 台不同设备",
+        "主要缺陷类型: 色泽不均 (出现 2 次)",
+        "分析样本数: 30 条记录, 缺陷 2 条"
+      ]
+    },
+    {
+      "source_type": "设备",
+      "source_id": "M1_01",
+      "risk_score": 1.08,
+      "weighted_score": 1.403,
+      "defect_rate": 21.4,
+      "severity_score": 2.67,
+      "rework_failure_rate": 33.3,
+      "total_records": 28,
+      "defective_count": 6,
+      "evidence_details": [
+        "返工失败率较高 (33.3% vs 基线 31.2%)",
+        "主要缺陷类型: 尺寸偏差(1次), 杂质(1次), 裂纹(1次)",
+        "分析样本数: 28 条记录, 其中缺陷 6 条"
+      ]
+    },
+    {
+      "source_type": "设备-操作员组合",
+      "source_id": "M2_02-张师傅",
+      "risk_score": 0.929,
+      "weighted_score": 1.393,
+      "defect_rate": 20.0,
+      "severity_score": 4.0,
+      "rework_failure_rate": 0.0,
+      "total_records": 5,
+      "defective_count": 1,
+      "evidence_details": [
+        "组合缺陷严重程度较高 (当前: 4.0 vs 基线: 3.12)",
+        "涉及 2 个产品批次",
+        "使用 3 批原料",
+        "主要缺陷类型: 密封不严(1次)",
+        "分析样本数: 5 条记录, 缺陷 1 条"
+      ]
+    },
+    {
+      "source_type": "操作员",
+      "source_id": "李师傅",
+      "risk_score": 1.336,
+      "weighted_score": 1.336,
+      "defect_rate": 25.0,
+      "severity_score": 3.0,
+      "rework_failure_rate": 50.0,
+      "total_records": 24,
+      "defective_count": 6,
+      "evidence_details": [
+        "操作员 李师傅 的返工失败率较高 (50.0%)",
+        "该操作员操作过 2 台不同设备: M1_01, M1_02",
+        "分析样本数: 24 条记录"
+      ]
+    },
+    {
+      "source_type": "设备",
+      "source_id": "M2_01",
+      "risk_score": 0.938,
+      "weighted_score": 1.22,
+      "defect_rate": 15.6,
+      "severity_score": 3.6,
+      "rework_failure_rate": 20.0,
+      "total_records": 32,
+      "defective_count": 5,
+      "evidence_details": [
+        "主要缺陷类型: 密封不严(2次), 裂纹(1次), 杂质(1次)",
+        "分析样本数: 32 条记录, 其中缺陷 5 条"
+      ]
+    },
+    {
+      "source_type": "设备",
+      "source_id": "M1_02",
+      "risk_score": 0.936,
+      "weighted_score": 1.216,
+      "defect_rate": 8.3,
+      "severity_score": 3.0,
+      "rework_failure_rate": 50.0,
+      "total_records": 24,
+      "defective_count": 2,
+      "evidence_details": [
+        "返工失败率较高 (50.0% vs 基线 31.2%)",
+        "主要缺陷类型: 色泽不均(1次), 密封不严(1次)",
+        "分析样本数: 24 条记录, 其中缺陷 2 条"
+      ]
+    },
+    {
+      "source_type": "操作员",
+      "source_id": "张师傅",
+      "risk_score": 1.138,
+      "weighted_score": 1.138,
+      "defect_rate": 17.6,
+      "severity_score": 4.0,
+      "rework_failure_rate": 33.3,
+      "total_records": 17,
+      "defective_count": 3,
+      "evidence_details": [
+        "操作员 张师傅 的缺陷严重程度较高 (当前: 4.0 vs 基线: 3.12)",
+        "操作员 张师傅 的返工失败率较高 (33.3%)",
+        "该操作员操作过 2 台不同设备: M2_01, M2_02",
+        "分析样本数: 17 条记录"
+      ]
+    },
+    {
+      "source_type": "生产线",
+      "source_id": "LINE_2",
+      "risk_score": 1.029,
+      "weighted_score": 1.131,
+      "defect_rate": 18.2,
+      "severity_score": 3.5,
+      "rework_failure_rate": 25.0,
+      "total_records": 44,
+      "defective_count": 8,
+      "evidence_details": [
+        "缺陷严重程度较高 (当前: 3.5 vs 基线: 3.12)",
+        "生产线 LINE_2 包含 2 台设备: M2_01, M2_02",
+        "涉及 2 名操作员",
+        "使用 4 批原料",
+        "分析样本数: 44 条记录, 缺陷 8 条"
+      ]
+    },
+    {
+      "source_type": "设备-操作员组合",
+      "source_id": "M2_01-刘师傅",
+      "risk_score": 0.734,
+      "weighted_score": 1.101,
+      "defect_rate": 15.0,
+      "severity_score": 3.33,
+      "rework_failure_rate": 0.0,
+      "total_records": 20,
+      "defective_count": 3,
+      "evidence_details": [
+        "组合缺陷严重程度较高 (当前: 3.33 vs 基线: 3.12)",
+        "涉及 3 个产品批次",
+        "使用 4 批原料",
+        "主要缺陷类型: 密封不严(2次), 尺寸偏差(1次)",
+        "分析样本数: 20 条记录, 缺陷 3 条"
+      ]
+    },
+    {
+      "source_type": "生产线",
+      "source_id": "LINE_1",
+      "risk_score": 0.977,
+      "weighted_score": 1.075,
+      "defect_rate": 15.4,
+      "severity_score": 2.75,
+      "rework_failure_rate": 37.5,
+      "total_records": 52,
+      "defective_count": 8,
+      "evidence_details": [
+        "返工失败率较高 (37.5%)",
+        "生产线 LINE_1 包含 2 台设备: M1_01, M1_02",
+        "涉及 2 名操作员",
+        "使用 4 批原料",
+        "分析样本数: 52 条记录, 缺陷 8 条"
+      ]
+    },
+    {
+      "source_type": "操作员",
+      "source_id": "刘师傅",
+      "risk_score": 0.963,
+      "weighted_score": 0.963,
+      "defect_rate": 18.5,
+      "severity_score": 3.2,
+      "rework_failure_rate": 20.0,
+      "total_records": 27,
+      "defective_count": 5,
+      "evidence_details": [
+        "操作员 刘师傅 的缺陷严重程度较高 (当前: 3.2 vs 基线: 3.12)",
+        "该操作员操作过 2 台不同设备: M2_01, M2_02",
+        "分析样本数: 27 条记录"
+      ]
+    },
+    {
+      "source_type": "设备-操作员组合",
+      "source_id": "M1_01-王师傅",
+      "risk_score": 0.594,
+      "weighted_score": 0.891,
+      "defect_rate": 15.4,
+      "severity_score": 2.0,
+      "rework_failure_rate": 0.0,
+      "total_records": 13,
+      "defective_count": 2,
+      "evidence_details": [
+        "涉及 3 个产品批次",
+        "使用 4 批原料",
+        "主要缺陷类型: 尺寸偏差(1次), 色泽不均(1次)",
+        "分析样本数: 13 条记录, 缺陷 2 条",
+        "组合表现略差于单独操作员表现 (组合: 15.4%, 操作员单独: 7.1%)"
+      ]
+    },
+    {
+      "source_type": "操作员",
+      "source_id": "王师傅",
+      "risk_score": 0.396,
+      "weighted_score": 0.396,
+      "defect_rate": 7.1,
+      "severity_score": 2.0,
+      "rework_failure_rate": 0.0,
+      "total_records": 28,
+      "defective_count": 2,
+      "evidence_details": [
+        "该操作员操作过 2 台不同设备: M1_02, M1_01",
+        "分析样本数: 28 条记录"
+      ]
+    },
+    {
+      "source_type": "返工失败风险",
+      "source_id": "裂纹",
+      "risk_score": 0.0,
+      "weighted_score": 0.0,
+      "defect_rate": 100.0,
+      "severity_score": 3.0,
+      "rework_failure_rate": 0.0,
+      "total_records": 2,
+      "defective_count": 2,
+      "evidence_details": [
+        "缺陷类型 '裂纹' 的返工失败率为 0.0%",
+        "平均严重程度: 3.0",
+        "分析样本数: 2 条缺陷记录"
+      ]
+    },
+    {
+      "source_type": "返工失败风险",
+      "source_id": "尺寸偏差",
+      "risk_score": 0.0,
+      "weighted_score": 0.0,
+      "defect_rate": 100.0,
+      "severity_score": 3.33,
+      "rework_failure_rate": 0.0,
+      "total_records": 3,
+      "defective_count": 3,
+      "evidence_details": [
+        "缺陷类型 '尺寸偏差' 的返工失败率为 0.0%",
+        "平均严重程度: 3.33",
+        "分析样本数: 3 条缺陷记录"
+      ]
+    },
+    {
+      "source_type": "返工失败风险",
+      "source_id": "密封不严",
+      "risk_score": 0.0,
+      "weighted_score": 0.0,
+      "defect_rate": 100.0,
+      "severity_score": 3.5,
+      "rework_failure_rate": 0.0,
+      "total_records": 4,
+      "defective_count": 4,
+      "evidence_details": [
+        "缺陷类型 '密封不严' 的返工失败率为 0.0%",
+        "平均严重程度: 3.5",
+        "分析样本数: 4 条缺陷记录"
+      ]
+    }
+  ],
+  "batch_risks": [
+    {
+      "product_batch": "BATCH_B",
+      "risk_score": 1.788,
+      "risk_level": "中",
+      "total_records": 32,
+      "defective_count": 6,
+      "defect_rate": 18.8,
+      "top_risk_sources": [
+        {
+          "type": "原料",
+          "id": "RM_BAD",
+          "count": 6,
+          "reason": "该原料批次在本批次产生 6 个缺陷"
+        },
+        {
+          "type": "设备",
+          "id": "M2_01",
+          "count": 4,
+          "reason": "该设备在本批次产生 4 个缺陷"
+        },
+        {
+          "type": "操作员",
+          "id": "刘师傅",
+          "count": 4,
+          "reason": "该操作员在本批次产生 4 个缺陷"
+        },
+        {
+          "type": "设备",
+          "id": "M2_02",
+          "count": 2,
+          "reason": "该设备在本批次产生 2 个缺陷"
+        },
+        {
+          "type": "操作员",
+          "id": "张师傅",
+          "count": 2,
+          "reason": "该操作员在本批次产生 2 个缺陷"
+        }
+      ],
+      "summary": "批次 BATCH_B 共 32 件产品，发现 6 个缺陷，缺陷率 18.8%。主要缺陷类型：密封不严(3次), 尺寸偏差(2次), 杂质(1次)。其中 1 件返工失败。风险等级：中。"
+    },
+    {
+      "product_batch": "BATCH_C",
+      "risk_score": 1.625,
+      "risk_level": "中",
+      "total_records": 32,
+      "defective_count": 7,
+      "defect_rate": 21.9,
+      "top_risk_sources": [
+        {
+          "type": "原料",
+          "id": "RM_BAD",
+          "count": 6,
+          "reason": "该原料批次在本批次产生 6 个缺陷"
+        },
+        {
+          "type": "设备",
+          "id": "M1_01",
+          "count": 5,
+          "reason": "该设备在本批次产生 5 个缺陷"
+        },
+        {
+          "type": "操作员",
+          "id": "李师傅",
+          "count": 5,
+          "reason": "该操作员在本批次产生 5 个缺陷"
+        }
+      ],
+      "summary": "批次 BATCH_C 共 32 件产品，发现 7 个缺陷，缺陷率 21.9%。主要缺陷类型：焊接缺陷(2次), 杂质(1次), 裂纹(1次)。其中 3 件返工失败。风险等级：中。"
+    },
+    {
+      "product_batch": "BATCH_A",
+      "risk_score": 0.65,
+      "risk_level": "低",
+      "total_records": 32,
+      "defective_count": 3,
+      "defect_rate": 9.4,
+      "top_risk_sources": [
+        {
+          "type": "原料",
+          "id": "RM_BAD",
+          "count": 2,
+          "reason": "该原料批次在本批次产生 2 个缺陷"
+        }
+      ],
+      "summary": "批次 BATCH_A 共 32 件产品，发现 3 个缺陷，缺陷率 9.4%。主要缺陷类型：裂纹(1次), 色泽不均(1次), 尺寸偏差(1次)。其中 1 件返工失败。风险等级：低。"
+    }
+  ],
+  "line_summaries": [
+    {
+      "production_line": "LINE_2",
+      "total_records": 44,
+      "defective_count": 8,
+      "defect_rate": 18.2,
+      "avg_severity": 3.5,
+      "rework_failure_rate": 25.0,
+      "key_observations": [
+        "缺陷最多的设备：M2_01 (5 个缺陷)",
+        "返工失败最多的设备：M2_01",
+        "需关注的原料批次：RM_BAD(8次)",
+        "生产线包含 2 台设备",
+        "涉及 2 名操作员"
+      ]
+    },
+    {
+      "production_line": "LINE_1",
+      "total_records": 52,
+      "defective_count": 8,
+      "defect_rate": 15.4,
+      "avg_severity": 2.75,
+      "rework_failure_rate": 37.5,
+      "key_observations": [
+        "缺陷最多的设备：M1_01 (6 个缺陷)",
+        "返工失败最多的设备：M1_01",
+        "需关注的原料批次：RM_BAD(6次), RM_001(2次)",
+        "生产线包含 2 台设备",
+        "涉及 2 名操作员"
+      ]
+    }
+  ]
+}
